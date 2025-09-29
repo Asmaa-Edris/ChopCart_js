@@ -1,0 +1,13 @@
+.card{
+    transition: all .3s ease-in-out;
+        transform: translateY(0px);
+
+}
+
+.card:hover{
+    border:2px solid red!important;
+    box-shadow: 0 0px 1px red;
+    transform: translateY(-7px);
+        transition: all .3s ease-in-out;
+
+}
